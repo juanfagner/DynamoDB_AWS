@@ -1,0 +1,57 @@
+{
+  "Music": [
+    {
+      "PutRequest": {
+        "Item": {
+          "Artist": {
+            "S": "Legião Urbana"
+          },
+          "SongTitle": {
+            "S": "Tempo Perdido"
+          },
+          "AlbumTitle": {
+            "S": "Dois"
+          },
+          "SongYear": {
+            "S": "1992"
+          }
+        }
+      }
+    },
+    {
+      "Item": {
+        "Artist": {
+          "S": "Legião Urbana"
+        },
+        "SongTitle": {
+          "S": "Quase sem querer"
+        },
+        "AlbumTitle": {
+          "S": "Dois"
+        },
+        "SongYear": {
+          "S": "1992"
+        }
+      }
+    }
+  },
+  {
+    "PutRequest": {
+      "Item": {
+        "Artist": {
+          "S": "Legião Urbana"
+        },
+        "SongTitle": {
+          "S": "Pais e Filhos"
+        },
+        "AlbumTitle": {
+          "S": "As quatro estações"
+        },
+        "SongYear": {
+          "S": "1991"
+        }
+      }
+    }
+  }
+]
+}
